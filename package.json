@@ -1,0 +1,11 @@
+{
+  "name": "doctorbot-healthcheck-free",
+  "version": "1.0.0",
+  "description": "🩺 Free Security & Health Audit. Your OpenClaw deserves a check-up. This skill performs a non-invasive scan to detect security risks, outdated software, and misconfigurations.",
+  "metadata": {
+    "openclaw": {
+      "emoji": "🩺",
+      "category": "utility"
+    }
+  }
+}
